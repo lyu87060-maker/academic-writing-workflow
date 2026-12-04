@@ -1,4 +1,4 @@
 interface:
-  display_name: "Academic Writing Workflow V2.1"
-  short_description: "Run or resume a seven-stage academic workflow"
+  display_name: "Academic Writing Workflow V2.2.0"
+  short_description: "Author-led writing, evidence review and stage handoffs"
   default_prompt: "Use $academic-writing-workflow to start or resume my academic project and give me the next-stage handoff."
