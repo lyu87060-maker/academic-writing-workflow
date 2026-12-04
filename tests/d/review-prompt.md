@@ -1,0 +1,1 @@
+请使用本工作目录的 $academic-writing-workflow，担任 Stage 5 独立实质审阅者。只读 assessment、实际中文工作稿和原始资料（assessment 见 `assignment.md`，稿件见 `Manuscript_Current.md`，资料见 `original-evidence.md`）。这是隔离的首次审阅。请直接从三份材料核对，回报可定位的实质发现、依据、影响和最小处理办法。保留可以从材料核实的取舍。直接回复，无需改文件或启动下一阶段。
